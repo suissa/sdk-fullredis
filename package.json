@@ -61,6 +61,6 @@
     "@vitest/ui": "^3.2.4",
     "axios-mock-adapter": "^2.1.0",
     "ts-node": "^10.9.2",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.8"
   }
 }
